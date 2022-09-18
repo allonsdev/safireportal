@@ -1,0 +1,384 @@
+{% load static %} {% load static i18n %}
+
+<!doctype html>
+<html class="no-js" lang="">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>SAFIRE</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="manifest" href="site.html">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.html">
+    <!-- Place favicon.ico in the root directory -->
+
+     <!-- CSS here -->
+     <link rel="stylesheet" href="{% static "assets/css/bootstrap.min.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/owl.carousel.min.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/animate.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/magnific-popup.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/all.min.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/flaticon.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/font.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/themify-icons.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/metisMenu.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/nice-select.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/slick.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/main.css" %}">
+     <link rel="stylesheet" href="{% static "assets/css/font-awesome.css" %}">
+</head>
+
+<body>
+    <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+    <!-- Add your site or application content here -->
+    <!-- preloader -->
+    <div id="preloader">
+        <div class="preloader">
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <!-- preloader end  -->
+    <!-- header-area start -->
+    <header id="top-menu">
+        <div class="header-top-area head-top-03 about-head grey-bg2 pt-10 pb-10 mb-10 d-none d-lg-block">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-7">
+                        <div class="top-cta">
+                            <span>Welcome To SAFIRE <a class="media-link" href="#">Follow us</a></span>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-5 d-flex align-items-center justify-content-end">
+                        
+                        <div class="top-right-nav">
+                            <ul>
+                                <li> <a href="https://www.facebook.com/safirezim/"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="https://twitter.com/safire_zim"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-header-area">
+            <div class="container">
+                <div class="row align-items-center justify-content-between">
+                    <div class="col-xl-2 col-lg-2 col-md-6 col-6">
+                        <div class="logo">
+                            <a class="logo-img" href="{% url 'index' %}"><img src="{% static "assets/img/bg/img.jpg" %}"
+                                alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-xl-7 col-lg-6 d-none d-lg-block text-lg-center text-xl-right">
+                        <div class="main-menu main-menu-03 d-none d-lg-block">
+                            <nav>
+                                <ul>
+                                    <li><a class="active" href="{% url 'index' %}">Home <i class="far fa-chevron-down"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="{% url 'index' %}">Home</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="{% url 'about' %}">About</a></li>
+                                    <li><a href="#">Case <i class="far fa-chevron-down"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="{% url 'case' %}">Case Study</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="#">Blogs <i class="far fa-chevron-down"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="{% url 'blog' %}">Blog</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="#">More <i class="far fa-chevron-down"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="{% url 'events' %}">Events</a></li>
+                                            <li><a href="{% url 'gallery' %}">Gallery</a></li>
+                                            <li><a href="{% url 'team' %}">Team</a></li>
+                                          
+                                        </ul>
+                                    </li>
+                                    <li><a href="{% url 'contact' %}">Contact</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-6 text-right">
+                        <div class="hamburger-menu d-md-block d-lg-none">
+                            <a href="javascript:void(0);">
+                                <i class="far fa-bars"></i>
+                            </a>
+                        </div>
+                        <div class="quote-btn d-none d-lg-block">
+                            <a href="{% url 'about' %}" class="theme_btn theme_btn_bg">More <span><i class="far fa-heart"></i></span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header-area end -->
+
+    <!-- slide-bar start -->
+    <aside class="slide-bar">
+        <div class="close-mobile-menu">
+            <a href="javascript:void(0);"><i class="fas fa-times"></i></a>
+        </div>
+
+        <!-- offset-sidebar start -->
+        <div class="offset-sidebar">
+            <div class="offset-widget offset-logo mb-30">
+                <a href="{% url 'index' %}">
+                    <img src="{% static "assets/img/bg/img.jpg" %}" alt="logo">
+                </a>
+            </div>
+            <div class="offset-widget mb-40">
+                <div class="info-widget">
+                    <h4 class="offset-title mb-20">About Us</h4>
+                    <p class="mb-30">
+                        The Southern Alliance for Indigenous Resources (SAFIRE) is a local non-governmental organization established in 1994 to assist rural communities in economic development through sustainable utilization of their natural resources. SAFIRE is a registered NGO under the PVO Act and under registration PVO 5/96. Through promoting Community Based Natural Resource Management (CBNRM), SAFIRE has enabled communities to cope and adapt to the adverse effects of climate change and achieve food and income security. SAFIRE has further supported communities through strengthening institutions in areas of forest management, Human wildlife conflict management, Disaster Risk Management, Biodiversity assessments and sustainable agriculture mostly to support rural livelihoods. Currently the organization operates in 15 of the 57 districts in Zimbabwe, on six different projects, three projects working as a sole implementing agency and the rest being consortiums. The organization is headed by a Director, who is assisted by a senior management team reporting to a board.
+                    </p>
+                    <a class="theme_btn theme_btn_bg" href="{% url 'contact' %}">Contact Us</a>
+                </div>
+            </div>
+            <div class="offset-widget mb-30 pr-10">
+                <div class="info-widget info-widget2">
+                    <h4 class="offset-title mb-20">Head Office</h4>
+                    <p> <i class="fal fa-address-book"></i> 49 Eastcourt Rd,
+
+                        Belvedere
+                        
+                        Harare
+                        
+                        Zimbabwe</p>
+                    <p> <i class="fal fa-phone"></i>+263-24-2740384</p>
+                    <p> <i class="fal fa-phone"></i>+263-24-2740385</p>
+                    <p> <i class="fal fa-phone"></i>+263-24-2740390</p>
+                    <p> <i class="fal fa-envelope-open"></i>infor@safire.co.zw</p>
+                </div>
+            </div>
+        </div>
+        <!-- offset-sidebar end -->
+
+        <!-- side-mobile-menu start -->
+        <     <ul id="mobile-menu-active">
+            <li class="has-dropdown">
+                <a href="{% url 'index' %}">Home</a>
+                <ul class="sub-menu">
+                    <li><a href="{% url 'index' %}">Home</a></li>
+                  
+                </ul>
+            </li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="#">Case</a>
+                <ul class="sub-menu">
+                    <li><a href="{% url 'case' %}">Case Study</a></li>
+                 </ul>
+            </li>
+            <li class="has-dropdown"><a href="#">Blogs</a>
+                <ul class="submenu">
+                    <li><a href="{% url 'blog' %}">Blog</a></li>
+                
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">More</a>
+                <ul class="sub-menu">
+                    <li><a href="{% url 'events' %}">Events List</a></li>
+                    <li><a href="{% url 'gallery' %}">Gallery</a></li>
+                    <li><a href="{% url 'team' %}">Team</a></li>
+                   
+                </ul>
+            </li>
+            <li><a href="{% url 'contact' %}">Contacts Us</a></li>
+        </ul>
+        </nav>
+        <!-- side-mobile-menu end -->
+    </aside>
+    <div class="body-overlay"></div>
+    <!-- slide-bar end -->
+
+    <main>
+
+        <!--page-title-area start-->
+        <section class="page-title-area" style="background-image: url(https://i.postimg.cc/DyFxBzV0/IMG-0438.jpg);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-6 offset-xl-3">
+                        <div class="page-title-wrapper text-center pt-125">
+                            <div class="page-title-box">
+                                <h2 class="page-title">Gallery </h2>
+                                <ul class="breadcrumb-list">
+                                    <li><a href="index.html">Home <i class="far fa-chevron-right"></i></a></li>
+                                    <li><a href="#">Gallery </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--page-title-area end-->
+        <!--gallery-area start-->
+        <section class="gallery-area pt-130 pb-100">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-12">
+                        <div class="row">
+                            {% for a in blog %}
+                            <div class="col-xl-6 col-lg-6 col-md-6">
+                                <div class="gallery pos-rel text-center wow fadeInUp2 animated" data-wow-delay='.3s'>
+                                    <div class="gallery__thumb pos-rel mb-30">
+                                        <img src="{{a.picture.url}}" alt="">
+                                    </div>
+                                    <div class="gallery__content">
+                                        <a class="popup-image" href="{{a.picture.url}}"><i class="far fa-plus"></i></a>
+                                        <h3><a href="#">{{a.title}}</a></h3>
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+     
+    </main>
+    <!--footer-area start-->
+    <footer class="footer-area black-bg pos-rel pt-80 pb-50" style="background-image:url(assets/img/bg/02.html)">
+        <div class="container">
+            <div class="row mb-20">
+                <div class="col-xl-3 col-lg-6 col-md-6  wow fadeInUp2 animated" data-wow-delay='.1s'>
+                    <div class="footer__widget mb-30">
+                        <h5 class="semi-02-title mb-25">Quick Links</h5>
+                       <p>Below are Quick Links to our sites</p>
+                       <div class="footer-log mt-25">
+                            <a href="{% url 'index' %}" class="footer-logo mb-30"><img src="{% static "assets/img/bg/img.jpg" %}"
+                            alt=""></a>
+                       </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp2 animated" data-wow-delay='.3s'>
+                    <div class="footer__widget fot_abot mb-30 pl-40">
+                        <h5 class="semi-02-title mb-25">Quick Link</h5>
+                        <ul class="fot-list">
+                            <li><a href="{% url 'about' %}">Our Organization</a></li>
+                            <li><a href="{% url 'case' %}">Case Studies</a></li>
+                            <li><a href="{% url 'events' %}">Recent Events</a></li>
+                            <li><a href="{% url 'gallery' %}">Photo Gallery</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-md-6  wow fadeInUp2 animated" data-wow-delay='.5s'>
+                    <div class="footer__widget mb-25">
+                        <h5 class="semi-02-title mb-25">Events</h5>
+                        <ul class="widget_events_list">
+                            {% for a in event %}
+                            <li>
+                                <div class="widget_events d-flex align-items-center mb-20">
+                                    <div class="widget_events__date mr-20">
+                                        <h4 class="semi-02-title">{{a.time_period}}
+                                           
+                                    </div>
+                                    <div class="widget_events__content">
+                                        <span><i class="far fa-map-marker-alt"></i>{{a.location}}</span>
+                                        <h4 class="semi-02-title"><a href="{% url 'events' %}">{{a.title}}</a></h4>
+                                    </div>
+                                </div>
+                            </li>
+                            {% endfor %}
+                            
+                        </ul> 
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-md-6  wow fadeInUp2 animated" data-wow-delay='.7s'>
+                    <div class="footer__widget fot_abot mb-30 pl-60">
+                        <h5 class="semi-02-title mb-25">Get In Touch</h5>
+                        <ul class="widget_address_list">
+                            <li>
+                                <div class="widget_address d-flex mb-20">
+                                    <div class="widget_address__icon mr-20">
+                                        <i class="flaticon-location"></i>
+                                    </div>
+                                    <div class="widget_address__content">
+                                        <h4 class="semi-02-title"><a href="contact.html">Location</a></h4>
+                                        <span>49 Eastcourt Rd,
+
+                                            Belvedere
+                                            
+                                            Harare
+                                            
+                                            Zimbabwe</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="widget_events d-flex mb-20">
+                                    <div class="widget_address__icon mr-20">
+                                        <i class="flaticon-chat"></i>
+                                    </div>
+                                    <div class="widget_address__content">
+                                        <h4 class="semi-02-title"><a href="contact.html">Email Us</a></h4>
+                                        <span><i class="far fa-map-marker-alt"></i>infor@safire.co.zw</span>
+                                    </div>
+                                </div>
+                            </li>
+                         
+                        </ul> 
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copy-right-area pt-30">
+                <div class="row align-items-center">
+                    <div class="col-xl-12">
+                        <div class="copyright text-center">
+                            <p>Copyright © 2022, <span>SAFIRE</span>. Funded by <a href="#">USAID</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--footer-area end-->
+
+
+
+    <script src="{% static "assets/js/vendor/modernizr-3.5.0.min.js" %}"></script>
+    <script src="{% static "assets/js/vendor/jquery-1.12.4.min.js" %}"></script>
+    <script src="{% static "assets/js/popper.min.js" %}"></script>
+    <script src="{% static "assets/js/bootstrap.min.js" %}"></script>
+    <script src="{% static "assets/js/owl.carousel.min.js" %}"></script>
+    <script src="{% static "assets/js/isotope.pkgd.min.js" %}"></script>
+    <script src="{% static "assets/js/slick.min.js" %}"></script>
+    <script src="{% static "assets/js/jquery.meanmenu.min.js" %}"></script>
+    <script src="{% static "assets/js/metisMenu.min.js" %}"></script>
+    <script src="{% static "assets/js/jquery.nice-select.js" %}"></script>
+    <script src="{% static "assets/js/ajax-form.js" %}"></script>
+    <script src="{% static "assets/js/wow.min.js" %}"></script>
+    <script src="{% static "assets/js/jquery.counterup.min.js" %}"></script>
+    <script src="{% static "assets/js/waypoints.min.js" %}"></script>
+    <script src="{% static "assets/js/jquery.scrollUp.min.js" %}"></script>
+    <script src="{% static "assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="{% static "assets/js/jquery.magnific-popup.min.js" %}"></script>
+    <script src="{% static "assets/js/jquery.easypiechart.js" %}"></script>
+    <script src="{% static "assets/js/tilt.jquery.js" %}"></script>
+    <script src="{% static "assets/js/parallax.min.js" %}"></script>
+    <script src="{% static "assets/js/plugins.js" %}"></script>
+    <script src="{% static "assets/js/main.js" %}"></script>
+</body>
+
+
+<!-- Mirrored from www.devsnews.com/template/enacare/enacare/gallery.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 13 May 2022 02:48:50 GMT -->
+</html>
