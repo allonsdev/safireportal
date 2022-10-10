@@ -91,7 +91,7 @@ class Gallery(models.Model):
 class Projects(models.Model):
     time_period = models.CharField(max_length=300,blank=True, null=True)
     title = models.CharField(max_length=300,blank=True, null=True)
-    description = models.CharField(max_length=300,blank=True, null=True)
+    description = models.TextField(max_length=3000,blank=True, null=True)
     funder = models.CharField(max_length=300,blank=True, null=True)
     location = models.CharField(max_length=300,blank=True, null=True)
     created_at = models.DateTimeField(default=timezone.now)
@@ -101,6 +101,19 @@ class Projects(models.Model):
 
     def __str__(self):
         return self.title
+
+
+class StrategicPillars(models.Model):
+    title = models.CharField(max_length=300,blank=True, null=True)
+    description = models.TextField(max_length=3000,blank=True, null=True)
+    created_at = models.DateTimeField(default=timezone.now)
+    pic = models.ImageField(upload_to='pic/',default='default.png')
+    
+
+
+    def __str__(self):
+        return self.title
+
 
 
 

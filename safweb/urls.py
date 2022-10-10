@@ -13,5 +13,6 @@ urlpatterns = [
     path('events', views.eventslist, name='events'),
     path('gallery', views.gallery, name='gallery'),
     path('team', views.team, name='team'),
+    path('strategic', views.strategic, name='strategic'),
     path('event-details/<int:id>', views.eventdetails, name='event-details'),
     ]

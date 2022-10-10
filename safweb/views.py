@@ -7,7 +7,8 @@ def index(request):
     team=Team.objects.all().order_by('id')[:4]
     event = Events.objects.all().order_by('-id')[:4]
     blog = Blog.objects.all().order_by('-id')[:4]
-    return render(request ,'index.html',{'team':team,'event':event,'blog':blog})
+    project = Projects.objects.all()
+    return render(request ,'index.html',{'team':team,'event':event,'blog':blog,'project':project})
 
 def about(request):
     team=Team.objects.all().order_by('id')[:4]
@@ -65,3 +66,9 @@ def team(request):
     event = Events.objects.all().order_by('-id')[:4]
     blog = Blog.objects.all().order_by('-id')[:4]
     return render(request,'team.html',{'team':team,'event':event,'blog':blog})
+
+
+def strategic(request):
+    team=StrategicPillars.objects.all()
+    event = Events.objects.all().order_by('-id')[:4]
+    return render(request, 'blog-standard.html',{'team':team,'event':event})
