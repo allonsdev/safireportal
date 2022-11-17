@@ -59,6 +59,10 @@ def gallery(request):
     event = Events.objects.all().order_by('-id')[:4]
     blog = Blog.objects.all().order_by('-id')[:4]
     gallery = Gallery.objects.all()
+    print(gallery)
+    for a in gallery:
+        print(a.title)
+        print(a.picture.url)
     return render(request,'gallery.html',{'team':team,'event':event,'blog':blog,'gallery':gallery})
 
 def team(request):
